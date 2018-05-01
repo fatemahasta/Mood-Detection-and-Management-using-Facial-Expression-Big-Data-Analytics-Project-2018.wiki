@@ -5,11 +5,11 @@
 ### Sriram Mentey, Class ID: 12
 
 
-### PPT Link
+### Presentation Link
 
 [BDA PPT](https://drive.google.com/file/d/18TOBrdD-4tq5qprRBqHAh-TB71ZslE4_/view)
 
-### Video Link
+### Video Submission Link
 
 [Click Here to See Video](https://www.youtube.com/watch?v=TkhJKmo-MOY&feature=youtu.be)
 
