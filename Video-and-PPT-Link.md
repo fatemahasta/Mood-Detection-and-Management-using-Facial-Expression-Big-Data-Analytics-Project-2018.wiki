@@ -7,8 +7,7 @@
 
 ### Presentation Link
 
-[BDA PPT](https://drive.google.com/file/d/18TOBrdD-4tq5qprRBqHAh-TB71ZslE4_/view)
-
+[PPT](https://drive.google.com/file/d/1M3JvxbxZvce9z1JtXefpLr4ekNaoWTqj/view?usp=sharing)
 ### Video Submission Link
 
 [Click Here to See Video](https://www.youtube.com/watch?v=TkhJKmo-MOY&feature=youtu.be)
